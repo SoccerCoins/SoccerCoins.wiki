@@ -1,20 +1,24 @@
 Simon Wentworth - 42
+
 CEO
 
 English FA Registered Football Intermediary, UK entrepreneur.
 
 Daryl Willard - 35
+
 Director of Football 
 
 UEFA PRO coach and former Youth Coach at Chelsea FC and Tottenham Hotspur, also former sporting director of Azerbaijan
 
 Alex McCarthy - 28
+
 Technical Director
 
 Expert talent spotter and youth player development expert. Sports Management BA Hons
 
 Jacobus de Bruijn - 20
-Vice President - Estates & Logisitics
+
+Vice President of Estates & Logisitics
 
 Excellent organisational skills and infrastructure experience
 
