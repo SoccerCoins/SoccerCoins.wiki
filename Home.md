@@ -1,5 +1,6 @@
 Welcome to the SoccerCoins wiki!
 
+Tagline: Join The Game!
 
 Ticker: SOCCR
 
