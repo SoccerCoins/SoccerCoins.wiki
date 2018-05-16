@@ -3,7 +3,9 @@ Welcome to the SoccerCoins wiki!
 
 Ticker: SOCCR
 
-Crowdsale: https://wizard.poa.network/invest?addr=0x93422217403b7E059BA3B42BaB20514f0Eb6f162&networkID=1
+Crowdsale: 
+
+https://wizard.poa.network/invest?addr=0x93422217403b7E059BA3B42BaB20514f0Eb6f162&networkID=1
 
 Contract Creating Address: 
 
