@@ -2,6 +2,8 @@ Please direct all correspondence to
 
 SoccerCoins may be reached in the following ways:
 
+Telegram: https://t.me/soccercoins 
+
 email: info@soccercoins.io
 
 Telephone: +44 1424 427 540
