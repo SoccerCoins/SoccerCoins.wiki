@@ -1,0 +1,1 @@
+Annual SoccerCoins conference to be held in the UK with all coin holders invited at preferential package rates and to see academy work in progress and to debate all things in the professional game and annual strategic plans.
