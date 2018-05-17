@@ -1,3 +1,5 @@
+![SoccerCoins](http://soccercoins.io/wp-content/uploads/2018/05/Asset-1-100.jpg)
+
 Welcome to the SoccerCoins wiki!
 
 Tagline: Join The Game!
