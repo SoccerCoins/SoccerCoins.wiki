@@ -3,7 +3,7 @@
 **CEO**
 
 **English FA Registered Football Intermediary, UK entrepreneur.
-Owner of Stars Football Academy - www.starsfootball.co.uk **
+Owner of Stars Football Academy - www.starsfootball.co.uk**
 
 
 
